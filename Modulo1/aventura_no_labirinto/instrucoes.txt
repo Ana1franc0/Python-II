@@ -1,0 +1,33 @@
+
+          AVENTURA NO LABIRINTO - INSTRUÇÕES          
+
+OBJETIVO:
+- Encontre a saída do labirinto (representada por 'S')
+- Colete todos os itens ('$') para maximizar sua pontuação
+
+CONTROLES:
+- W ou ↑ : Mover para cima
+- A ou ← : Mover para esquerda
+- S ou ↓ : Mover para baixo
+- D ou → : Mover para direita
+- ESC    : Sair do jogo
+- R      : Reiniciar nível
+
+SÍMBOLOS:
+- P : Jogador
+- # : Parede (intransponível)
+- $ : Item para coletar (+10 pontos)
+- . : Caminho livre
+- S : Saída do labirinto
+
+REGRAS:
+1. Você não pode atravessar paredes
+2. Cada movimento custa 1 ponto
+3. Itens coletados valem 10 pontos
+4. Chegar à saída com todos os itens coletados dá bônus
+5. Você tem movimentos limitados em cada nível
+
+DICAS:
+- Planeje seu caminho antes de se mover
+- Tente coletar todos os itens antes de sair
+- Use a visualização do labirinto para se orientar
